@@ -70,6 +70,13 @@ export const mockData = {
           "icon": "https://123bw.cn/logo.png"
         },
         {
+          "id": "site-1795446440106",
+          "name": "risetiveb榜单",
+          "url": "https://risetive.com/affiliates",
+          "description": "",
+          "icon": ""
+        },
+        {
           "id": "site-1790142055177",
           "name": "X榜单【X】",
           "url": "https://xbangdan.com/articles/",
