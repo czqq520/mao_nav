@@ -187,6 +187,13 @@ export const mockData = {
           "url": "https://radar.zichuanlan.top/",
           "description": "",
           "icon": ""
+        },
+        {
+          "id": "site-1796221210825",
+          "name": "公益广告档案馆",
+          "url": "https://psa-archive.pages.dev/",
+          "description": "",
+          "icon": ""
         }
       ]
     },
