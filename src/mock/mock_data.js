@@ -555,6 +555,13 @@ export const mockData = {
           "url": "https://fish.audio/zh-CN/",
           "description": "",
           "icon": ""
+        },
+        {
+          "id": "site-1796781635481",
+          "name": "优云智算",
+          "url": "https://console.compshare.cn/light-gpu/console/resources",
+          "description": "",
+          "icon": ""
         }
       ]
     },
@@ -1268,13 +1275,6 @@ export const mockData = {
           "icon": ""
         },
         {
-          "id": "site-1786067954977",
-          "name": "优云智算",
-          "url": "https://www.compshare.cn/",
-          "description": "",
-          "icon": ""
-        },
-        {
           "id": "site-1787275889769",
           "name": "免费地址证明",
           "url": "https://www.cczd.cc.cd/",
@@ -1285,13 +1285,6 @@ export const mockData = {
           "id": "site-1788142821336",
           "name": "partnerboost联盟",
           "url": "https://www.partnerboost.com/",
-          "description": "",
-          "icon": ""
-        },
-        {
-          "id": "site-1788154649454",
-          "name": "优云智算",
-          "url": "https://console.compshare.cn/light-gpu/console/resources",
           "description": "",
           "icon": ""
         },
