@@ -1944,6 +1944,13 @@ export const mockData = {
           "url": "https://github.com/2dust/v2rayN",
           "description": "",
           "icon": ""
+        },
+        {
+          "id": "site-1796994628181",
+          "name": "无审查 NSFW AI",
+          "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+          "description": "",
+          "icon": ""
         }
       ]
     },
